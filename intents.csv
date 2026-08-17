@@ -1,0 +1,51 @@
+text,intent
+Where is my order?,order_tracking
+Can I track my package?,order_tracking
+I want to track my order,order_tracking
+Where is my package?,order_tracking
+How can I check my delivery status?,order_tracking
+I want to cancel my order,cancel_order
+Please cancel my purchase,cancel_order
+Can I cancel my order?,cancel_order
+I don't want this order anymore,cancel_order
+Cancel my order please,cancel_order
+I want a refund,refund_request
+How can I get my money back?,refund_request
+Please refund my order,refund_request
+I need a refund,refund_request
+Can you return my money?,refund_request
+My payment failed,payment_failed
+Why did my payment fail?,payment_failed
+I cannot complete the payment,payment_failed
+My card payment was declined,payment_failed
+Payment is not working,payment_failed
+What payment methods do you accept?,payment_methods
+Can I pay using UPI?,payment_methods
+Do you accept credit cards?,payment_methods
+What are the available payment options?,payment_methods
+Can I pay with a debit card?,payment_methods
+I forgot my password,password_reset
+How can I reset my password?,password_reset
+I need to change my password,password_reset
+Help me reset my password,password_reset
+I cannot remember my password,password_reset
+My account is locked,account_locked
+I cannot access my account,account_locked
+My account has been locked,account_locked
+Why is my account locked?,account_locked
+I am unable to log into my account,account_locked
+My delivery is late,delivery_delay
+My order has not arrived,delivery_delay
+Why is my delivery delayed?,delivery_delay
+My package is taking too long,delivery_delay
+The delivery is late,delivery_delay
+I received the wrong item,wrong_item
+You sent me the wrong product,wrong_item
+My order contains the wrong item,wrong_item
+I got a different product,wrong_item
+This is not what I ordered,wrong_item
+My product arrived damaged,damaged_item
+The item is broken,damaged_item
+I received a damaged product,damaged_item
+My package was damaged,damaged_item
+The product is damaged,damaged_item
